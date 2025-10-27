@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <color name="colorPrimary">#ffa200</color>
+    <color name="colorPrimaryDark">#ffa200</color>
+    <color name="colorAccent">#ffa200</color>
+
+    <color name="orangeColor">#ffa200</color>
+
+
+    <color name="greyColor">#aeadad</color>
+    <color name="blackColor">#1d1d1d</color>
+    <color name="whiteColor">#FFFFFF</color>
+    <color name="transparent">@android:color/transparent</color>
+
+
+    <color name="redColor">#f51b00</color>
+
+    <color name="greenColor">#4b8b3b</color>
+
+    <color name="textColor">#ffffff</color>
+
+    <color name="darkGrey">#515151</color>
+
+    <color name="backGroundColor">#EEEEEE</color>
+
+
+    <color name="mtrl_textinput_default_box_stroke_color" tools:override="true">#2C3643</color>
+
+    <color name="shimmer_background">#dddddd</color>
+
+
+</resources>

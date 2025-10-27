@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "493642036660",
+    "project_id": "pooledin-924d0",
+    "storage_bucket": "pooledin-924d0.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:493642036660:android:55e666c2e73346d687eee1",
+        "android_client_info": {
+          "package_name": "com.syntecx.pooledin"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "493642036660-iucn4ll6s73dtqnktqsr44jkrn5atlil.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD0n3naWWY_YK4p9nr0s3IYIQhcXKZ12uo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "493642036660-iucn4ll6s73dtqnktqsr44jkrn5atlil.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,203 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".Activities.General.EmployeeDetailActivity">
+
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@drawable/circle_background"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical"
+            android:paddingLeft="10dp"
+            android:paddingRight="10dp">
+
+
+            <ImageView
+                android:id="@+id/backArrow"
+                android:layout_width="20dp"
+                android:layout_height="20dp"
+                android:layout_marginTop="10dp"
+                android:src="@drawable/back_arrow" />
+
+
+            <ImageView
+                android:layout_width="match_parent"
+                android:layout_height="90dp"
+                android:layout_marginTop="10dp"
+                android:padding="20dp"
+                android:src="@drawable/app_logo" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:fontFamily="@font/segoe_ui"
+                android:gravity="center"
+                android:text="Employee Details"
+                android:textColor="@color/colorPrimary"
+                android:textSize="28sp"
+                android:textStyle="bold" />
+
+
+            <EditText
+                android:id="@+id/orgNameET"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:layout_marginLeft="10dp"
+                android:layout_marginTop="20dp"
+                android:layout_marginRight="10dp"
+                android:gravity="center|left"
+                android:paddingLeft="8dp"
+                android:fontFamily="@font/segoe_ui"
+                android:paddingRight="8dp"
+                android:background="@drawable/textview_oval_grey_shape"
+                android:textColor="@color/blackColor"
+                android:textSize="16sp"
+                android:inputType="text"
+                android:textColorHint="@color/greyColor"
+                android:hint="Organization Name" />
+
+
+            <EditText
+                android:id="@+id/cityET"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:layout_marginLeft="10dp"
+                android:layout_marginTop="10dp"
+                android:layout_marginRight="10dp"
+                android:fontFamily="@font/segoe_ui"
+                android:gravity="center|left"
+                android:paddingLeft="8dp"
+                android:paddingRight="8dp"
+                android:background="@drawable/textview_oval_grey_shape"
+                android:textColor="@color/blackColor"
+                android:textSize="16sp"
+                android:inputType="text"
+                android:textColorHint="@color/greyColor"
+                android:hint="City" />
+
+            <EditText
+                android:id="@+id/contactPersonET"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:fontFamily="@font/segoe_ui"
+                android:layout_marginLeft="10dp"
+                android:layout_marginTop="10dp"
+                android:layout_marginRight="10dp"
+                android:gravity="center|left"
+                android:paddingLeft="8dp"
+                android:paddingRight="8dp"
+                android:background="@drawable/textview_oval_grey_shape"
+                android:textColor="@color/blackColor"
+                android:textSize="16sp"
+                android:inputType="text"
+                android:textColorHint="@color/greyColor"
+                android:hint="Contact Person" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:orientation="horizontal"
+                android:layout_marginLeft="10dp"
+                android:layout_marginTop="10dp"
+                android:layout_marginRight="10dp"
+                android:gravity="center">
+
+
+                <EditText
+                    android:layout_width="70dp"
+                    android:layout_height="50dp"
+                    android:gravity="center|left"
+                    android:paddingLeft="8dp"
+                    android:paddingRight="8dp"
+                    android:fontFamily="@font/segoe_ui"
+                    android:background="@drawable/textview_oval_grey_shape"
+                    android:textColor="@color/blackColor"
+                    android:textSize="16sp"
+                    android:enabled="false"
+                    android:inputType="number"
+                    android:textColorHint="@color/greyColor"
+                    android:hint="+92" />
+
+
+                <EditText
+                    android:id="@+id/contactNumberET"
+                    android:layout_width="match_parent"
+                    android:layout_height="50dp"
+                    android:layout_marginLeft="5dp"
+                    android:gravity="center|left"
+                    android:fontFamily="@font/segoe_ui"
+                    android:paddingLeft="8dp"
+                    android:paddingRight="8dp"
+                    android:background="@drawable/textview_oval_grey_shape"
+                    android:textColor="@color/blackColor"
+                    android:textSize="16sp"
+                    android:inputType="number"
+                    android:maxLength="10"
+                    android:textColorHint="@color/greyColor"
+                    android:hint="Contact Number" />
+
+            </LinearLayout>
+
+
+            <EditText
+                android:id="@+id/noOfEmployeeET"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:layout_marginLeft="10dp"
+                android:layout_marginTop="10dp"
+                android:layout_marginRight="10dp"
+                android:gravity="center|left"
+                android:paddingLeft="8dp"
+                android:fontFamily="@font/segoe_ui"
+                android:paddingRight="8dp"
+                android:background="@drawable/textview_oval_grey_shape"
+                android:textColor="@color/blackColor"
+                android:textSize="16sp"
+                android:inputType="number"
+                android:textColorHint="@color/greyColor"
+                android:hint="No of Employee" />
+
+
+
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:gravity="center"
+                android:layout_marginLeft="10dp"
+                android:layout_marginRight="10dp"
+                android:layout_marginTop="20dp"
+                android:layout_marginBottom="20dp">
+
+                <Button
+                    android:id="@+id/submitBtn"
+                    android:layout_width="200dp"
+                    android:layout_height="50dp"
+                    android:text="Submit"
+                    android:textSize="18sp"
+                    android:fontFamily="@font/segoe_ui"
+                    android:textColor="@color/whiteColor"
+                    android:background="@drawable/button_oval_orange_shape"/>
+
+
+            </LinearLayout>
+
+
+
+
+        </LinearLayout>
+
+    </ScrollView>
+
+</LinearLayout>

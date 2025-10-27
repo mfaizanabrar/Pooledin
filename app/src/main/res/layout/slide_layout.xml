@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/whiteColor"
+    android:gravity="center"
+    android:weightSum="2.5"
+    android:orientation="vertical">
+
+
+
+
+    <ImageView
+        android:id="@+id/sliderImageView"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1.5"
+        android:layout_marginTop="20dp"
+        android:layout_marginLeft="30dp"
+        android:layout_marginRight="30dp"
+        android:background="@color/transparent"
+        android:src="@drawable/app_icon" />
+
+
+    <TextView
+        android:id="@+id/sliderHeading"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="0.5"
+        android:gravity="center"
+        android:text="Heading"
+        android:fontFamily="@font/segoe_ui"
+        android:layout_marginLeft="30dp"
+        android:layout_marginRight="30dp"
+        android:textColor="@color/colorPrimary"
+        android:textSize="24sp"
+        android:textStyle="bold"></TextView>
+
+
+    <TextView
+        android:id="@+id/sliderDesc"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="0.5"
+        android:layout_marginLeft="20dp"
+        android:layout_marginRight="20dp"
+        android:gravity="center"
+        android:layout_marginBottom="20dp"
+        android:fontFamily="@font/segoe_ui"
+        android:text="Description"
+        android:textColor="@color/blackColor"
+        android:textSize="16sp"></TextView>
+
+</LinearLayout>

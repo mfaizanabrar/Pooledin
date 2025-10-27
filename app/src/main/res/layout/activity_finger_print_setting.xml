@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/whiteColor"
+    tools:context=".Activities.General.FingerPrintSettingActivity">
+
+    <include
+        layout="@layout/app_bar_text"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content" />
+
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+
+        <LinearLayout
+            android:id="@+id/emptyLayout"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_marginLeft="20dp"
+            android:layout_marginTop="20dp"
+            android:layout_marginRight="20dp"
+            android:gravity="center|top"
+            android:orientation="vertical"
+            android:visibility="visible">
+
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:text="If you want to disabled fingerprint login, then check the disbale button."
+                android:textColor="@color/blackColor"
+                android:textSize="20dp"></TextView>
+
+            <CheckBox
+                android:id="@+id/disabledCheckBox"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:buttonTint="@color/colorPrimaryDark"
+                android:text="Disabled FingerPrint"
+                android:textColor="@color/blackColor"
+                android:textSize="20sp"></CheckBox>
+
+
+        </LinearLayout>
+
+
+        <LinearLayout
+            android:id="@+id/fingerPrintLayout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="50dp"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:visibility="gone">
+
+            <ImageView
+                android:id="@+id/fingerprintImage"
+                android:layout_width="72dp"
+                android:layout_height="72dp"
+                android:layout_below="@+id/headingLabel"
+                android:layout_centerHorizontal="true"
+                app:srcCompat="@drawable/fingerprint_black" />
+
+            <TextView
+                android:id="@+id/paraLabel"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/fingerprintImage"
+                android:layout_centerHorizontal="true"
+                android:padding="20dp"
+                android:text="Press this to access Finger Print Scanner"
+                android:textAlignment="center"
+                android:textColor="@color/blackColor" />
+
+
+        </LinearLayout>
+
+
+    </LinearLayout>
+
+</LinearLayout>

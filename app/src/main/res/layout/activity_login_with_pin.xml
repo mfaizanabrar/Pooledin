@@ -1,0 +1,322 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/whiteColor"
+    android:orientation="vertical"
+    tools:context=".Activities.General.Login.LoginWithPinActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="70dp"
+        android:background="@color/whiteColor"
+        android:gravity="center"
+        android:orientation="horizontal">
+
+
+        <ImageView
+            android:id="@+id/backArrowBtn"
+            android:layout_width="30dp"
+            android:layout_height="50dp"
+            android:layout_marginLeft="10dp"
+            android:visibility="gone"
+            app:srcCompat="@drawable/back_arrow"
+            tools:ignore="VectorDrawableCompat" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:gravity="center"
+            android:orientation="horizontal">
+
+
+            <ImageView
+                android:layout_width="wrap_content"
+                android:layout_height="50dp"
+                android:padding="5dp"
+                app:srcCompat="@drawable/app_logo"
+                tools:ignore="VectorDrawableCompat" />
+
+        </LinearLayout>
+
+
+    </LinearLayout>
+
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:fillViewport="true">
+
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:gravity="center|top"
+            android:orientation="vertical"
+            android:weightSum="1">
+
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="1"
+                android:gravity="center"
+                android:orientation="vertical">
+
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="0dp"
+                    android:layout_weight="0.9"
+                    android:gravity="center"
+                    android:orientation="vertical">
+
+                    <pl.droidsonroids.gif.GifImageView
+                        android:layout_width="match_parent"
+                        android:layout_height="200dp"
+                        android:layout_marginLeft="20dp"
+                        android:layout_marginRight="20dp"
+                        android:padding="20dp"
+                        android:src="@drawable/pin" />
+
+
+                    <TextView
+                        android:id="@+id/numberDisplayTV"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="30dp"
+                        android:layout_marginBottom="5dp"
+                        android:gravity="center"
+                        android:text="Enter your PIN against"
+                        android:textColor="@color/colorPrimaryDark"
+                        android:textSize="18sp"
+                        android:textStyle="bold"></TextView>
+
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="70dp"
+                        android:layout_marginLeft="20dp"
+                        android:layout_marginTop="20dp"
+                        android:layout_marginRight="20dp"
+                        android:gravity="center"
+                        android:orientation="horizontal">
+
+
+                        <View
+                            android:layout_width="12dp"
+                            android:layout_height="match_parent"
+                            android:background="@color/orangeColor"></View>
+
+                        <ImageView
+                            android:id="@+id/eyeCloseBtn"
+                            android:layout_width="50dp"
+                            android:layout_height="match_parent"
+                            android:layout_gravity="center"
+                            android:background="@color/greyColor"
+                            android:padding="12dp"
+                            android:src="@drawable/close_eye"
+                            android:visibility="gone"></ImageView>
+
+
+                        <ImageView
+                            android:id="@+id/eyeOpenBtn"
+                            android:layout_width="50dp"
+                            android:layout_height="match_parent"
+                            android:layout_gravity="center"
+                            android:background="@color/greyColor"
+                            android:padding="12dp"
+                            android:src="@drawable/open_eye"></ImageView>
+
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:background="@drawable/edittext_shape"
+                            android:gravity="center"
+                            android:orientation="horizontal">
+
+
+                            <EditText
+                                android:id="@+id/numberOneET"
+                                android:layout_width="50dp"
+                                android:layout_height="match_parent"
+                                android:background="@drawable/textview_grey_shape"
+
+                                android:gravity="center"
+                                android:hint=""
+                                android:inputType="textPassword"
+                                android:maxLength="1"
+                                android:textSize="20sp"
+                                android:textStyle="bold"></EditText>
+
+                            <EditText
+                                android:id="@+id/numberTwoET"
+                                android:layout_width="50dp"
+                                android:layout_height="match_parent"
+                                android:layout_marginLeft="10dp"
+                                android:background="@drawable/textview_grey_shape"
+
+                                android:gravity="center"
+                                android:hint=""
+                                android:inputType="textPassword"
+                                android:maxLength="1"
+                                android:textSize="20sp"
+                                android:textStyle="bold"></EditText>
+
+
+                            <EditText
+                                android:id="@+id/numberThreeET"
+                                android:layout_width="50dp"
+                                android:layout_height="match_parent"
+                                android:layout_marginLeft="10dp"
+                                android:background="@drawable/textview_grey_shape"
+
+                                android:gravity="center"
+                                android:hint=""
+                                android:inputType="textPassword"
+                                android:maxLength="1"
+                                android:textSize="20sp"
+                                android:textStyle="bold"></EditText>
+
+                            <EditText
+                                android:id="@+id/numberFourET"
+                                android:layout_width="50dp"
+                                android:layout_height="match_parent"
+                                android:layout_marginLeft="10dp"
+                                android:background="@drawable/textview_grey_shape"
+
+                                android:gravity="center"
+                                android:hint=""
+                                android:inputType="textPassword"
+                                android:maxLength="1"
+                                android:textSize="20sp"
+                                android:textStyle="bold"></EditText>
+
+
+                        </LinearLayout>
+
+
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="40dp"
+                        android:layout_marginLeft="30dp"
+                        android:layout_marginTop="15dp"
+                        android:layout_marginRight="30dp"
+                        android:gravity="center"
+                        android:orientation="horizontal">
+
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Forgot PIN ?  "
+
+                            android:textColor="@color/darkGrey"
+                            android:textSize="16sp" />
+
+                        <TextView
+                            android:id="@+id/resetCode"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Reset it now"
+                            android:textColor="@color/orangeColor"
+                            android:textSize="18sp"
+                            android:textStyle="bold" />
+
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:id="@+id/fingerPrintLayout"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="5dp"
+                        android:layout_marginBottom="10dp"
+                        android:gravity="center"
+                        android:orientation="vertical"
+                        android:visibility="gone">
+
+
+                        <ImageView
+                            android:id="@+id/fingerprintImage"
+                            android:layout_width="72dp"
+                            android:layout_height="72dp"
+                            android:layout_below="@+id/headingLabel"
+                            android:layout_centerHorizontal="true"
+                            app:srcCompat="@drawable/fingerprint" />
+
+                        <TextView
+                            android:id="@+id/paraLabel"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_below="@+id/fingerprintImage"
+                            android:layout_centerHorizontal="true"
+
+                            android:text="Press this to access Finger Print Scanner"
+                            android:textAlignment="center"
+                            android:textColor="@color/darkGrey" />
+
+
+                    </LinearLayout>
+
+                    <Button
+                        android:id="@+id/loginBtn"
+                        android:layout_width="match_parent"
+                        android:layout_height="50dp"
+                        android:layout_marginLeft="20dp"
+                        android:layout_marginTop="25dp"
+                        android:layout_marginRight="20dp"
+                        android:background="@drawable/rounded_orange_rectangular"
+
+                        android:text="Login"
+                        android:textAllCaps="false"
+                        android:textColor="@color/whiteColor"
+                        android:textSize="18sp"></Button>
+
+                </LinearLayout>
+
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="0dp"
+                    android:layout_weight="0.1"
+                    android:gravity="center"
+                    android:orientation="horizontal"
+                    android:visibility="visible">
+
+
+                    <TextView
+                        android:id="@+id/loginTV"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Login with another number?"
+                        android:textColor="@color/orangeColor"
+                        android:textSize="16sp"></TextView>
+
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginLeft="5dp"
+                        android:text="LOGIN"
+                        android:textColor="@color/orangeColor"
+                        android:textSize="18sp"
+                        android:textStyle="bold"
+                        android:visibility="gone"></TextView>
+
+                </LinearLayout>
+
+            </LinearLayout>
+
+
+        </LinearLayout>
+
+    </ScrollView>
+
+
+</LinearLayout>

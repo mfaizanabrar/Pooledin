@@ -1,0 +1,509 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/backGroundColor"
+    android:orientation="vertical"
+    tools:context=".Activities.General.FaqsActivity">
+
+
+    <ImageView
+        android:id="@+id/arrow"
+        android:layout_width="22dp"
+        android:layout_height="22dp"
+        android:layout_gravity="left|center"
+        android:layout_marginLeft="10dp"
+        android:layout_marginTop="10dp"
+        android:src="@drawable/back_arrow" />
+
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_marginBottom="10dp"
+            android:layout_marginLeft="10dp"
+            android:layout_marginRight="10dp"
+            android:layout_marginTop="10dp"
+            android:orientation="vertical"
+            android:weightSum="3">
+
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="5dp"
+                    android:gravity="center"
+
+                    android:text="Frequently asked questions"
+                    android:textColor="@color/colorPrimary"
+                    android:textSize="28sp"></TextView>
+
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp"
+
+                    android:gravity="center|left"
+                    android:text="Everything you need to know to use PooledIn"
+                    android:textColor="@color/darkGrey"
+                    android:textSize="16sp"></TextView>
+
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp"
+                    android:gravity="center"
+                    android:orientation="vertical">
+
+
+                    <LinearLayout
+                        android:id="@+id/firstCardLayout"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:background="@drawable/rectangular_expand_grey_shape"
+                        android:gravity="center"
+                        android:orientation="horizontal">
+
+
+                        <TextView
+                            android:id="@+id/firstTV"
+                            android:layout_width="match_parent"
+                            android:layout_height="50dp"
+                            android:drawableRight="@drawable/ic_arrow_down"
+
+                            android:gravity="center|left"
+                            android:paddingLeft="5dp"
+                            android:paddingRight="5dp"
+                            android:text="What is a PooledIn?"
+                            android:textColor="#000"
+                            android:textSize="14sp" />
+
+                    </LinearLayout>
+
+
+                    <LinearLayout
+                        android:id="@+id/firstOtherLayout"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:background="@drawable/welcome_shape"
+                        android:gravity="right"
+                        android:orientation="vertical"
+                        android:paddingBottom="5dp"
+                        android:paddingLeft="5dp"
+                        android:paddingRight="5dp"
+                        android:visibility="gone">
+
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+
+                            android:gravity="center|left"
+
+                            android:text="A PooledIn is a group savings tool where you and your groups save together for aperiod of time. Thriugh o PooledIn Circle (PC), you not only get financial coaching to empower you but you also reach your saving goals faster. As a shot form, we call it a PC"
+                            android:textColor="@color/darkGrey"
+                            android:textSize="13sp" />
+
+
+                    </LinearLayout>
+
+
+                </LinearLayout>
+
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp"
+                    android:gravity="center"
+                    android:orientation="vertical">
+
+
+                    <LinearLayout
+                        android:id="@+id/secondCardLayout"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:background="@drawable/rectangular_expand_grey_shape"
+                        android:gravity="center"
+                        android:orientation="horizontal">
+
+
+                        <TextView
+                            android:id="@+id/secondTV"
+                            android:layout_width="match_parent"
+                            android:layout_height="55dp"
+                            android:drawableRight="@drawable/ic_arrow_down"
+
+                            android:gravity="center|left"
+                            android:paddingLeft="5dp"
+                            android:paddingRight="5dp"
+                            android:text="How is a PooledIn better than the offline traditional committees?"
+                            android:textColor="#000"
+                            android:textSize="14sp" />
+
+                    </LinearLayout>
+
+
+                    <LinearLayout
+                        android:id="@+id/secondOtherLayout"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:background="@drawable/welcome_shape"
+                        android:gravity="right"
+                        android:orientation="vertical"
+                        android:paddingBottom="5dp"
+                        android:paddingLeft="5dp"
+                        android:paddingRight="5dp"
+                        android:visibility="gone">
+
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+
+                            android:gravity="center|left"
+                            android:text="With all the information and management at your fingertips, PooledIn allows you to manage your PooledIn Circle (PC) in an efficient, transparent, and automated way. You don't need to write in journals or diaries, make phone calls for reminders, or do the math yourself because you app takes care of it."
+                            android:textColor="@color/darkGrey"
+                            android:textSize="13sp" />
+
+
+                    </LinearLayout>
+
+
+                </LinearLayout>
+
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp"
+                    android:gravity="center"
+                    android:orientation="vertical">
+
+
+                    <LinearLayout
+                        android:id="@+id/thirdCardLayout"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:background="@drawable/rectangular_expand_grey_shape"
+                        android:gravity="center"
+                        android:orientation="horizontal">
+
+
+                        <TextView
+                            android:id="@+id/thirdTV"
+                            android:layout_width="match_parent"
+                            android:layout_height="55dp"
+                            android:drawableRight="@drawable/ic_arrow_down"
+
+                            android:gravity="center|left"
+                            android:paddingLeft="5dp"
+                            android:paddingRight="5dp"
+                            android:text="Who can take part in a PooledIn?"
+                            android:textColor="#000"
+                            android:textSize="14sp" />
+
+                    </LinearLayout>
+
+
+                    <LinearLayout
+                        android:id="@+id/thirdOtherLayout"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:background="@drawable/welcome_shape"
+                        android:gravity="right"
+                        android:orientation="vertical"
+                        android:paddingBottom="5dp"
+                        android:paddingLeft="5dp"
+                        android:paddingRight="5dp"
+                        android:visibility="gone">
+
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+
+                            android:gravity="center|left"
+                            android:text="Anyone who want to save and has a group of people who thery want to start saving"
+                            android:textColor="@color/darkGrey"
+                            android:textSize="13sp" />
+
+
+                    </LinearLayout>
+
+
+                </LinearLayout>
+
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp"
+                    android:gravity="center"
+                    android:orientation="vertical">
+
+
+                    <LinearLayout
+                        android:id="@+id/fourCardLayout"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:background="@drawable/rectangular_expand_grey_shape"
+                        android:gravity="center"
+                        android:orientation="horizontal">
+
+
+                        <TextView
+                            android:id="@+id/fourTV"
+                            android:layout_width="match_parent"
+                            android:layout_height="55dp"
+                            android:drawableRight="@drawable/ic_arrow_down"
+
+                            android:gravity="center|left"
+                            android:paddingLeft="5dp"
+                            android:paddingRight="5dp"
+                            android:text="What is the role of a commissioner?"
+                            android:textColor="#000"
+                            android:textSize="14sp" />
+
+                    </LinearLayout>
+
+
+                    <LinearLayout
+                        android:id="@+id/fourOtherLayout"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:background="@drawable/welcome_shape"
+                        android:gravity="right"
+                        android:orientation="vertical"
+                        android:paddingBottom="5dp"
+                        android:paddingLeft="5dp"
+                        android:paddingRight="5dp"
+                        android:visibility="gone">
+
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+
+                            android:gravity="center|left"
+                            android:text="The commissioner, traditionally known as the committee manager, brings the group together and collects montly instalment for each member. The commissioner also gives 1 or more pre-decided members. The total pool of PooledIn Circle (PC) payout every month. The commissioner is also a member of the PooledIn Circle (PC)."
+                            android:textColor="@color/darkGrey"
+                            android:textSize="13sp" />
+
+
+                    </LinearLayout>
+
+
+                </LinearLayout>
+
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp"
+                    android:gravity="center"
+                    android:orientation="vertical">
+
+
+                    <LinearLayout
+                        android:id="@+id/fiveCardLayout"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:background="@drawable/rectangular_expand_grey_shape"
+                        android:gravity="center"
+                        android:orientation="horizontal">
+
+
+                        <TextView
+                            android:id="@+id/fiveTV"
+                            android:layout_width="match_parent"
+                            android:layout_height="55dp"
+                            android:drawableRight="@drawable/ic_arrow_down"
+
+                            android:gravity="center|left"
+                            android:paddingLeft="5dp"
+                            android:paddingRight="5dp"
+                            android:text="What is the role of a member?"
+                            android:textColor="#000"
+                            android:textSize="14sp" />
+
+                    </LinearLayout>
+
+
+                    <LinearLayout
+                        android:id="@+id/fiveOtherLayout"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:background="@drawable/welcome_shape"
+                        android:gravity="right"
+                        android:orientation="vertical"
+                        android:paddingBottom="5dp"
+                        android:paddingLeft="5dp"
+                        android:paddingRight="5dp"
+                        android:visibility="gone">
+
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+
+                            android:gravity="center|left"
+                            android:text="A member is anyone that the commissioner invites to a PooledIn Circle (PC) and pays instalments every month. By being part of a PooledIn Circle (PC), you not only get financial coaching that will empower you but you also reach your saving goals faster."
+                            android:textColor="@color/darkGrey"
+                            android:textSize="13sp" />
+
+
+                    </LinearLayout>
+
+
+                </LinearLayout>
+
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp"
+                    android:gravity="center"
+                    android:orientation="vertical">
+
+
+                    <LinearLayout
+                        android:id="@+id/sixCardLayout"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:background="@drawable/rectangular_expand_grey_shape"
+                        android:gravity="center"
+                        android:orientation="horizontal">
+
+
+                        <TextView
+                            android:id="@+id/sixTV"
+                            android:layout_width="match_parent"
+                            android:layout_height="55dp"
+                            android:drawableRight="@drawable/ic_arrow_down"
+
+                            android:gravity="center|left"
+                            android:paddingLeft="5dp"
+                            android:paddingRight="5dp"
+                            android:text="What is a payout?"
+                            android:textColor="#000"
+                            android:textSize="14sp" />
+
+                    </LinearLayout>
+
+
+                    <LinearLayout
+                        android:id="@+id/sixOtherLayout"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:background="@drawable/welcome_shape"
+                        android:gravity="right"
+                        android:orientation="vertical"
+                        android:paddingBottom="5dp"
+                        android:paddingLeft="5dp"
+                        android:paddingRight="5dp"
+                        android:visibility="gone">
+
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+
+                            android:gravity="center|left"
+                            android:text="A payout is the total ammount of savings contributed by the members and commissioner each month that is giver to one or more pre-decided members by the commissioner"
+                            android:textColor="@color/darkGrey"
+                            android:textSize="13sp" />
+
+
+                    </LinearLayout>
+
+
+                </LinearLayout>
+
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="10dp"
+                    android:layout_marginTop="10dp"
+                    android:gravity="center"
+                    android:orientation="vertical">
+
+
+                    <LinearLayout
+                        android:id="@+id/sevenCardLayout"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:background="@drawable/rectangular_expand_grey_shape"
+                        android:gravity="center"
+                        android:orientation="horizontal">
+
+
+                        <TextView
+                            android:id="@+id/sevenTV"
+                            android:layout_width="match_parent"
+                            android:layout_height="55dp"
+                            android:drawableRight="@drawable/ic_arrow_down"
+
+                            android:gravity="center|left"
+                            android:paddingLeft="5dp"
+                            android:paddingRight="5dp"
+                            android:text="What is an instalment?"
+                            android:textColor="#000"
+                            android:textSize="14sp" />
+
+                    </LinearLayout>
+
+
+                    <LinearLayout
+                        android:id="@+id/sevenOtherLayout"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:background="@drawable/welcome_shape"
+                        android:gravity="right"
+                        android:orientation="vertical"
+                        android:paddingBottom="5dp"
+                        android:paddingLeft="5dp"
+                        android:paddingRight="5dp"
+                        android:visibility="gone">
+
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+
+                            android:gravity="center|left"
+                            android:text="An instalment is the pre-decided amount that the members pay to the commissioner every month."
+                            android:textColor="@color/darkGrey"
+                            android:textSize="13sp" />
+
+
+                    </LinearLayout>
+
+
+                </LinearLayout>
+
+
+            </LinearLayout>
+
+
+        </LinearLayout>
+
+    </ScrollView>
+
+
+</LinearLayout>
